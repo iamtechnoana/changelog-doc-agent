@@ -1,0 +1,15 @@
+{
+  "schema_valid": true,
+  "must_contain": ["price", "workbook"],
+  "must_not_contain": ["refactor", "internal code", "endpoint", "migration", "spreadsheet"],
+  "min_length": 200,
+  "max_length": 3000,
+  "expected_item_count_min": 2,
+  "expected_item_count_max": 4,
+  "categories_expected": ["New Feature", "Improvement", "Bug Fix"],
+  "internal_changes_skipped": ["RG-404"],
+  "terminology_check": {
+    "forbidden": ["spreadsheet", "table", "field"],
+    "required": ["workbook"]
+  }
+}

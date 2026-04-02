@@ -1,0 +1,14 @@
+{
+  "schema_valid": true,
+  "must_contain": ["promotion", "CSV", "batch", "upload"],
+  "must_not_contain": ["API", "endpoint", "spreadsheet", "BatchPromotionService"],
+  "min_length": 300,
+  "max_length": 5000,
+  "mintlify_components": ["Steps"],
+  "required_sections": ["title:", "description:"],
+  "confidence_expected": ["high", "medium"],
+  "terminology_check": {
+    "forbidden": ["spreadsheet", "table", "preset"],
+    "required": ["workspace"]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_valid": true,
+  "must_contain": ["CSV", "export"],
+  "must_not_contain": ["API", "endpoint", "spreadsheet"],
+  "min_length": 200,
+  "max_length": 3000,
+  "mintlify_components": [],
+  "required_sections": ["title:", "description:"],
+  "confidence_expected": ["medium", "low"],
+  "terminology_check": {
+    "forbidden": ["spreadsheet", "table"],
+    "required": []
+  }
+}

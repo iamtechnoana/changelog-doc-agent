@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(make *)",
+      "Bash(python *)",
+      "Bash(pytest *)",
+      "Bash(alembic *)",
+      "Bash(ruff *)",
+      "Bash(mypy *)",
+      "Bash(celery *)",
+      "Bash(docker compose *)",
+      "Bash(curl *)",
+      "Bash(mkdir *)",
+      "Bash(cp *)",
+      "Bash(cat *)",
+      "Bash(grep *)",
+      "Read",
+      "Write",
+      "Grep",
+      "Glob"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(DROP *)",
+      "Bash(--force *)",
+      "Bash(git push --force *)",
+      "Bash(alembic downgrade base *)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write(src/**/*.py)",
+        "command": "ruff check --fix $FILE_PATH && ruff format $FILE_PATH"
+      },
+      {
+        "matcher": "Write(src/prompts/**)",
+        "command": "echo '⚠️  Prompt değişikliği tespit edildi — make test-prompts çalıştırmayı unutma'"
+      }
+    ]
+  }
+}

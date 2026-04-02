@@ -1,0 +1,41 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Data
+data/
+backups/
+*.db
+*.sqlite
+
+# ChromaDB
+chroma/
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Client pitch documents
+pitch/
+*.docx
+
+# Screenshots
+Ekran görüntüsü*
+*.png

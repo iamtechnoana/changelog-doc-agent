@@ -1,0 +1,14 @@
+{
+  "schema_valid": true,
+  "must_contain": ["workbook", "elasticity", "column", "price", "demand"],
+  "must_not_contain": ["API", "endpoint", "curl", "developer", "spreadsheet", "dashboard"],
+  "min_length": 400,
+  "max_length": 5000,
+  "mintlify_components": ["Steps", "Step"],
+  "required_sections": ["Prerequisites", "title:", "description:"],
+  "confidence_expected": ["high", "medium"],
+  "terminology_check": {
+    "forbidden": ["spreadsheet", "table", "field", "attribute", "preset", "data augmentation"],
+    "required": ["workbook", "column"]
+  }
+}

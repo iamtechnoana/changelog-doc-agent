@@ -1,0 +1,14 @@
+{
+  "name": "Cycle with issues missing descriptions",
+  "cycle": {
+    "name": "March Sprint",
+    "startsAt": "2025-03-01",
+    "endsAt": "2025-03-15",
+    "completedAt": "2025-03-15"
+  },
+  "issues": [
+    {"identifier": "RG-601", "title": "Add workbook sharing feature", "description": "Allow users to share workbooks with team members via email invitation."},
+    {"identifier": "RG-602", "title": "Improve enrichment column performance", "description": ""},
+    {"identifier": "RG-603", "title": "Fix assortment export timeout", "description": ""}
+  ]
+}

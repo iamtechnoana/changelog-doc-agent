@@ -1,0 +1,6 @@
+{
+  "name": "Perfect match — no inconsistencies expected",
+  "doc_path": "guides/pricing-columns.mdx",
+  "doc_content": "---\ntitle: Setting Up Pricing Columns\ndescription: Add and configure pricing columns in your workbook\n---\n\nPricing columns let you track and manage product prices in your workbook.\n\n<Steps>\n  <Step title=\"Open your workbook\">\n    Navigate to your workspace and open the workbook where you want to add pricing data.\n  </Step>\n  <Step title=\"Add a column\">\n    Click the **Add Column** button in the toolbar.\n  </Step>\n</Steps>",
+  "ui_text_strings": "Open workbook\nWorkspace\nAdd Column\nPricing\nExport CSV"
+}

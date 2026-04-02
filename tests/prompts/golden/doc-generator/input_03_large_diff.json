@@ -1,0 +1,6 @@
+{
+  "name": "Large code diff — should focus on user-impacting changes",
+  "feature_summary": "Name: Batch Promotion Builder\nModule: Promotions\nDescription: Users can create multiple promotional campaigns at once by uploading a CSV with product IDs, discount percentages, and date ranges. The system validates each row and creates campaigns in batch.\nUser Benefit: Marketing teams can launch seasonal promotions across hundreds of products in minutes instead of creating each campaign manually.\nPrerequisites: Active workspace, products imported\nRelated Features: Single promotion creator, CSV import\nSource: RG-350",
+  "rag_context": "Promotions in RetailGrid: Promotions are time-limited pricing campaigns. Create them from the Promotions tab in your workspace. Each promotion requires a product selection, discount rule, and date range.",
+  "code_diff": "TRUNCATED — This diff was 120,000 characters. Key changes: new BatchPromotionService class in src/promotions/batch.py, CSV parser in src/promotions/csv_parser.py, validation in src/promotions/validator.py, UI component in src/ui/BatchPromotionUpload.tsx. Based on available changes, the feature adds bulk CSV upload capability to the existing promotion builder."
+}

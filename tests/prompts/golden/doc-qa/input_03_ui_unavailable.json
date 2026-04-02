@@ -1,0 +1,6 @@
+{
+  "name": "UI data unavailable — should still check terminology",
+  "doc_path": "guides/import.mdx",
+  "doc_content": "---\ntitle: Importing Data\n---\n\nImport your product catalog into your spreadsheet. Click the Import button in the dashboard to start.\n\nUpload a CSV file with your product data fields.",
+  "ui_text_strings": "UI capture unavailable — app may be unreachable"
+}

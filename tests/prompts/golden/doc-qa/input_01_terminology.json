@@ -1,0 +1,6 @@
+{
+  "name": "Terminology inconsistency — spreadsheet vs workbook",
+  "doc_path": "guides/getting-started.mdx",
+  "doc_content": "---\ntitle: Getting Started\ndescription: Set up your first spreadsheet\n---\n\nWelcome to RetailGrid! Open your spreadsheet from the main dashboard.\n\n## Step 1: Create a Spreadsheet\n\nClick 'New Spreadsheet' in the top navigation. Configure your data fields and import your product catalog.\n\n## Step 2: Add Fields\n\nAdd pricing fields and inventory fields to your spreadsheet.",
+  "ui_text_strings": "Open workbook\nNew Workbook\nWorkspace Settings\nAdd Column\nPrice Elasticity\nExport CSV\nImport Data\nEnrichment"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Standard docs structure with some gaps",
+  "navigation": {
+    "name": "RetailGrid Docs",
+    "navigation": [
+      {"group": "Getting Started", "pages": ["introduction", "quickstart"]},
+      {"group": "Pricing", "pages": ["guides/pricing-overview", "guides/pricing-columns", "guides/bulk-update"]},
+      {"group": "Data", "pages": ["guides/import-csv"]}
+    ]
+  },
+  "doc_files": [
+    "introduction.mdx",
+    "quickstart.mdx",
+    "guides/pricing-overview.mdx",
+    "guides/pricing-columns.mdx",
+    "guides/bulk-update.mdx",
+    "guides/import-csv.mdx",
+    "guides/old-feature.mdx",
+    "guides/forecasting-basics.mdx"
+  ]
+}

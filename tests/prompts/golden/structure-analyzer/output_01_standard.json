@@ -1,0 +1,9 @@
+{
+  "schema_valid": true,
+  "must_contain": [],
+  "must_not_contain": [],
+  "min_suggestions": 1,
+  "max_suggestions": 10,
+  "orphan_pages_expected": ["guides/old-feature.mdx", "guides/forecasting-basics.mdx"],
+  "missing_modules_expected": ["Forecasting", "Promotions", "Assortment"]
+}

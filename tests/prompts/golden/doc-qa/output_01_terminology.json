@@ -1,0 +1,14 @@
+{
+  "schema_valid": true,
+  "must_contain": ["spreadsheet", "workbook"],
+  "must_not_contain": [],
+  "min_inconsistencies": 2,
+  "max_inconsistencies": 10,
+  "expected_issue_types": ["wrong_terminology"],
+  "expected_severity_min": "medium",
+  "terminology_fixes_expected": {
+    "spreadsheet": "workbook",
+    "dashboard": "workspace",
+    "fields": "columns"
+  }
+}

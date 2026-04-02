@@ -1,0 +1,13 @@
+{
+  "schema_valid": true,
+  "must_contain": ["sharing", "workbook"],
+  "must_not_contain": ["spreadsheet"],
+  "min_length": 100,
+  "max_length": 2000,
+  "expected_item_count_min": 2,
+  "expected_item_count_max": 3,
+  "terminology_check": {
+    "forbidden": ["spreadsheet"],
+    "required": []
+  }
+}

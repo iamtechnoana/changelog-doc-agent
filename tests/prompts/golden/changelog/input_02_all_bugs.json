@@ -1,0 +1,14 @@
+{
+  "name": "Bugfix-only cycle",
+  "cycle": {
+    "name": "Hotfix Sprint",
+    "startsAt": "2025-02-01",
+    "endsAt": "2025-02-05",
+    "completedAt": "2025-02-05"
+  },
+  "issues": [
+    {"identifier": "RG-501", "title": "Fix CSV import failing on special characters", "description": "CSV files with accented characters (ö, ü, ç) in product names were causing import failures."},
+    {"identifier": "RG-502", "title": "Fix forecast chart not rendering on Safari", "description": "Safari browser users saw a blank chart in the forecast module due to CSS compatibility issue."},
+    {"identifier": "RG-503", "title": "Fix template duplication creating orphan columns", "description": "Duplicating a template sometimes left orphan columns not linked to the new template."}
+  ]
+}

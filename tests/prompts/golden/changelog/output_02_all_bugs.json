@@ -1,0 +1,14 @@
+{
+  "schema_valid": true,
+  "must_contain": ["fix", "CSV"],
+  "must_not_contain": ["New Feature", "spreadsheet"],
+  "min_length": 150,
+  "max_length": 2000,
+  "expected_item_count_min": 3,
+  "expected_item_count_max": 3,
+  "categories_expected": ["Bug Fix"],
+  "terminology_check": {
+    "forbidden": ["spreadsheet", "table"],
+    "required": []
+  }
+}

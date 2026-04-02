@@ -1,0 +1,8 @@
+{
+  "schema_valid": true,
+  "must_contain": [],
+  "must_not_contain": [],
+  "min_inconsistencies": 0,
+  "max_inconsistencies": 5,
+  "expected_issue_types": ["wrong_terminology"]
+}
